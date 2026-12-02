@@ -1,0 +1,11 @@
+{
+  "name": "Company password policy (sample)",
+  "min_length": 10,
+  "require_uppercase": true,
+  "require_lowercase": true,
+  "require_digit": true,
+  "require_symbol": false,
+  "max_age_days": 120,
+  "lockout_threshold": 3,
+  "history_count": 3
+}
